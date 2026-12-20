@@ -33,12 +33,12 @@ window.EN_TOOLS_REGISTRY = [
   {
     "slug": "eliquid-calculator",
     "url": "en/tools/eliquid-calculator.html",
-    "title": "DIY E-Liquid Calculator",
+    "title": "DIY Vape Juice & E-Liquid Calculator",
     "category": "Gaming & DIY",
     "category_slug": "hobby",
     "icon": "🧪",
-    "summary": "Mix DIY vape juice with exact PG/VG ratios, nicotine strength, and multiple flavors in ml and grams.",
-    "keywords": "e-liquid calculator,vape juice calculator,diy eliquid,pg vg ratio,nicotine mixing,weight grams"
+    "summary": "Mix DIY vape juice & e-juice with exact PG/VG ratios, freebase or nic salt, and flavors in ml & grams.",
+    "keywords": "vape juice calculator,ejuice calculator,diy ejuice calculator,liquid calculator,e-liquid calculator,pg vg ratio,nic salt mixing,weight grams"
   },
   {
     "slug": "image-converter",
@@ -83,12 +83,12 @@ window.EN_TOOLS_REGISTRY = [
   {
     "slug": "nic-shot-calculator",
     "url": "en/tools/nic-shot-calculator.html",
-    "title": "Nicotine Shot & Shortfill Calculator",
+    "title": "Nic Salt & Nicotine Shot Calculator",
     "category": "Gaming & DIY",
     "category_slug": "hobby",
     "icon": "💧",
-    "summary": "Calculate how many 10ml nic shots (18mg/20mg) to add to 50ml or 100ml shortfills plus final PG/VG.",
-    "keywords": "nic shot calculator,shortfill calculator,100ml shortfill 3mg,50ml shortfill,uk vape,nicotine shot,pg vg"
+    "summary": "Calculate how many 10ml freebase (18mg) or nic salt (20mg) shots to add to 50ml/100ml shortfills.",
+    "keywords": "nic salt shot calculator,nic salt calculator,nicotine shot calculator,shortfill calculator,100ml shortfill 3mg,50ml shortfill,20mg nic salt,uk vape"
   },
   {
     "slug": "vape-ohm-law-calculator",
@@ -113,12 +113,12 @@ window.EN_TOOLS_REGISTRY = [
   {
     "slug": "psa-sensitivity-finder",
     "url": "en/tools/psa-sensitivity-finder.html",
-    "title": "PSA Method Sensitivity Finder",
+    "title": "PSA Method Sensitivity Calculator",
     "category": "Gaming & DIY",
     "category_slug": "hobby",
     "icon": "🖱️",
-    "summary": "Interactive 7-step PSA Method calculator to find your mathematically ideal FPS mouse sensitivity.",
-    "keywords": "psa method calculator,perfect sensitivity finder,valorant sensitivity finder,cs2 aim,fps sensitivity"
+    "summary": "Interactive 7-step PSA Method Calculator to find your perfect FPS mouse sensitivity for Valorant & CS2.",
+    "keywords": "psa method,psa method calculator,perfect sensitivity finder,valorant sensitivity finder,cs2 psa method,fps aim calculator"
   },
   {
     "slug": "monitor-distance-converter",
@@ -129,5 +129,15 @@ window.EN_TOOLS_REGISTRY = [
     "icon": "🔭",
     "summary": "Convert Horizontal/Vertical FOV across aspect ratios and calculate MDH 0% scoped/ADS sensitivity.",
     "keywords": "fov converter,ads sensitivity calculator,monitor distance 0%,valorant scope sens,cs2 zoom sens,horizontal vertical fov"
+  },
+  {
+    "slug": "nic-salt-calculator",
+    "url": "en/tools/nic-salt-calculator.html",
+    "title": "Nic Salt Calculator (Pod & 20mg)",
+    "category": "Gaming & DIY",
+    "category_slug": "hobby",
+    "icon": "🧂",
+    "summary": "Mix 50/50 nic salt pod e-liquid (10mg/20mg/35mg) or calculate 20mg nic salt shots in ml & grams.",
+    "keywords": "nic salt calculator,nic salt shot calculator,20mg nic salt,pod e-liquid calculator,50 50 nic salt,diy nic salt"
   }
 ];

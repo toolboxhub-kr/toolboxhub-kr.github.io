@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nic Salt Calculator &amp; 20mg Nic Salt Shot Mixer (Pod / MTL &amp; Shortfill) | ToolBox Hub</title>
+  <meta name="description" content="Free Nic Salt Calculator for mixing 10mg, 20mg, or custom nicotine salt e-liquid for pod systems (50/50 PG/VG) and shortfills. Outputs exact ml, grams, and 10ml nic salt shot counts." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="ToolBox Hub" />
+  <meta property="og:title" content="Nic Salt Calculator &amp; 20mg Nic Salt Shot Mixer | ToolBox Hub" />
+  <meta property="og:description" content="Mix smooth 50/50 nic salt pod e-liquid or calculate 20mg nic salt shots for shortfills in ml and grams." />
+  <meta property="og:url" content="https://toolboxhub-kr.github.io/en/tools/nic-salt-calculator.html" />
+  <link rel="canonical" href="https://toolboxhub-kr.github.io/en/tools/nic-salt-calculator.html" />
+
+  <meta name="tool:title" content="Nic Salt Calculator (Pod & 20mg)" />
+  <meta name="tool:category" content="Gaming & DIY" />
+  <meta name="tool:category_slug" content="hobby" />
+  <meta name="tool:icon" content="🧂" />
+  <meta name="tool:summary" content="Mix 50/50 nic salt pod e-liquid (10mg/20mg/35mg) or calculate 20mg nic salt shots in ml &amp; grams." />
+  <meta name="tool:keywords" content="nic salt calculator,nic salt shot calculator,20mg nic salt,pod e-liquid calculator,50 50 nic salt,diy nic salt" />
+  <meta name="tool:order" content="14" />
+
+  <link rel="stylesheet" href="../../assets/css/style.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Nic Salt Calculator & 20mg Nic Salt Shot Mixer",
+        "url": "https://toolboxhub-kr.github.io/en/tools/nic-salt-calculator.html",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Any",
+        "inLanguage": "en",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "description": "Free nicotine salt calculator for DIY 50/50 pod e-liquid mixing (ml & grams) and 20mg nic salt shot shortfills."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What PG/VG ratio is best for Nic Salt pod e-liquid?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A 50% PG / 50% VG ratio is the gold standard for refillable MTL pod systems (such as Caliburn, XROS, or Oxva) because it wicks smoothly through small coil ports without dry hits or leaking."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use a 20mg Nic Salt shot in a 50ml or 100ml shortfill?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes! Adding one 10ml 20mg nic salt shot to a 50ml shortfill makes 60ml at 3.33mg/ml, and adding two 10ml 20mg nic salt shots to a 100ml shortfill makes 120ml at 3.33mg/ml with a smoother throat hit than freebase."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is Nic Salt strength different from Freebase nicotine?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The mg/ml math is identical, but nicotine salts use benzoic or salicylic acid to lower pH, giving a much smoother throat hit and faster absorption at higher strengths (10mg–50mg) in low-wattage pods."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header id="site-header"></header>
+  <main class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a> <span>›</span> <span>Gaming &amp; DIY</span> <span>›</span> <span>Nic Salt Calculator</span>
+    </nav>
+    <section class="tool-hero">
+      <h1>🧂 Nic Salt Calculator &amp; 20mg Nic Salt Shot Mixer</h1>
+      <p>Mix smooth 50/50 nic salt pod e-liquid (ml &amp; grams) or calculate exact 20mg nic salt shots for shortfills.</p>
+    </section>
+    <div data-ad-slot="top"></div>
+
+    <section class="panel">
+      <div class="tool-layout">
+        <div>
+          <div class="form-section-title">Nic Salt Recipe Settings</div>
+          <div class="preset-chips" style="margin-bottom:14px;">
+            <button type="button" class="chip-btn" data-nsp="30-20-100-50">UK/EU Pod (30ml · 20mg · 50/50)</button>
+            <button type="button" class="chip-btn" data-nsp="30-10-100-50">Light Pod (30ml · 10mg · 50/50)</button>
+            <button type="button" class="chip-btn" data-nsp="30-35-100-50">US Pod (30ml · 35mg · 50/50)</button>
+            <button type="button" class="chip-btn" data-nsp="60-3.3-20-70">Shortfill 1×20mg Salt Shot</button>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="field-label" for="ns-vol">Total Batch Size</label>
+              <div class="input-group has-unit"><input type="number" id="ns-vol" value="30" min="5" max="1000" step="5" /><span class="input-unit">ml</span></div>
+            </div>
+            <div class="form-group">
+              <label class="field-label" for="ns-target">Target Nic Salt Strength</label>
+              <div class="input-group has-unit"><input type="number" id="ns-target" value="20" min="1" max="50" step="1" /><span class="input-unit">mg/ml</span></div>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="field-label" for="ns-base">Nic Salt Base Strength</label>
+              <select id="ns-base">
+                <option value="100" selected>100 mg/ml (DIY Bulk Salt Base)</option>
+                <option value="72">72 mg/ml (UK Bulk Base)</option>
+                <option value="48">48 mg/ml</option>
+                <option value="20">20 mg/ml (10ml TPD Salt Shots)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="field-label" for="ns-base-carrier">Salt Base Carrier</label>
+              <select id="ns-base-carrier">
+                <option value="100-0" selected>100% PG</option>
+                <option value="50-50">50% PG / 50% VG</option>
+                <option value="0-100">100% VG</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="field-label" for="ns-vg">Target VG % (Pod = 50%)</label>
+              <div class="input-group has-unit"><input type="number" id="ns-vg" value="50" min="20" max="85" step="5" /><span class="input-unit">% VG</span></div>
+            </div>
+            <div class="form-group">
+              <label class="field-label" for="ns-flv">Total Flavor Concentrate (PG)</label>
+              <div class="input-group has-unit"><input type="number" id="ns-flv" value="15" min="0" max="30" step="1" /><span class="input-unit">%</span></div>
+            </div>
+          </div>
+
+          <div class="btn-row"><button type="button" class="btn btn-primary" id="btn-copy-nsalt">Copy Nic Salt Recipe</button></div>
+        </div>
+
+        <div>
+          <div class="result-highlight">
+            <div class="rh-label">Nic Salt Batch Summary</div>
+            <div class="rh-value" id="nsalt-headline">30ml · 20mg/ml</div>
+            <div class="rh-sub" id="nsalt-sub">50% PG / 50% VG · Total Weight 0g</div>
+          </div>
+          <div id="nsalt-warn" style="display:none;padding:12px 14px;border-radius:10px;background:var(--danger-soft);color:var(--danger);font-size:0.86rem;font-weight:600;margin-bottom:12px;"></div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead><tr><th>Ingredient</th><th>%</th><th>Volume (ml)</th><th>Weight (g)</th></tr></thead>
+              <tbody id="nsalt-tbody"></tbody>
+            </table>
+          </div>
+          <div class="kpi-box" style="margin-top:14px;">
+            <div class="kpi-label">Recommended Pod Wattage &amp; Coil</div>
+            <div style="font-size:0.9rem;font-weight:700;" id="nsalt-coil-tip">-</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div data-ad-slot="middle"></div>
+
+    <article class="seo-article">
+      <h2>Nic Salt Strength &amp; Pod Coil Guide</h2>
+      <p>Nicotine salts are formulated for low-wattage Mouth-To-Lung (MTL) pod devices. Higher strengths (20mg–50mg) should always be vaped on <strong>0.8Ω–1.2Ω coils at 10W–18W</strong>, never on high-wattage sub-ohm tanks.</p>
+      <div class="formula-box">
+        Nic Salt Base Needed (ml) = (Batch ml × Target mg/ml) ÷ Base mg/ml<br />
+        Weight (g) = Volume (ml) × Specific Gravity (PG: 1.036 | VG: 1.261)
+      </div>
+      <div class="tip-box">
+        <strong>💡 Explore our full Vaping Calculator Suite:</strong>
+        <a href="nic-shot-calculator.html">50ml/100ml Shortfill Nic Shot Calculator</a> ·
+        <a href="eliquid-calculator.html">Multi-Flavor DIY Vape Juice Calculator</a> ·
+        <a href="vape-ohm-law-calculator.html">Ohm's Law &amp; Battery Amp Calculator</a> ·
+        <a href="eliquid-cost-calculator.html">DIY Savings Calculator</a>
+      </div>
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>Why do pod nic salt recipes use higher flavor percentages (12%–18%)?</summary>
+          <div class="faq-answer">Low-wattage pods vaporize less liquid per puff than sub-ohm tanks, so bumping flavor concentrates slightly (and keeping a 50/50 PG/VG ratio) delivers crisp, disposable-like flavor.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Can I make 20mg nic salt using 20mg nic salt shots?</summary>
+          <div class="faq-answer">Because adding flavor dilutes the base, a 20mg base can only reach about 16–17mg after adding 15% flavor. To hit a true 20mg/ml finished juice, you need a higher-strength base (48mg–100mg).</div>
+        </details>
+        <details class="faq-item">
+          <summary>What is the difference between 10mg and 20mg nic salt?</summary>
+          <div class="faq-answer">10mg suits light-to-moderate smokers or frequent pod vapers, while 20mg (the UK/EU maximum) matches the nicotine satisfaction of standard disposable vapes and heavy smoking.</div>
+        </details>
+      </div>
+    </article>
+
+    <div id="related-tools"></div>
+    <div data-ad-slot="bottom"></div>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="../../assets/js/ads-config.js"></script>
+  <script src="../../assets/js/en-tools-registry.js"></script>
+  <script src="../../assets/js/common.js"></script>
+  <script>
+    (function () {
+      const D_PG = 1.036, D_VG = 1.261;
+      let summaryTxt = "";
+      function update() {
+        const vol = Math.max(5, Number(document.getElementById("ns-vol").value) || 30);
+        const target = Math.max(0.5, Number(document.getElementById("ns-target").value) || 20);
+        const baseMg = Number(document.getElementById("ns-base").value) || 100;
+        const [bPg, bVg] = document.getElementById("ns-base-carrier").value.split("-").map((x) => Number(x) / 100);
+        const targetVg = Math.min(90, Math.max(10, Number(document.getElementById("ns-vg").value) || 50));
+        const targetPg = 100 - targetVg;
+        const flvPct = Math.min(35, Math.max(0, Number(document.getElementById("ns-flv").value) || 15));
+
+        const warn = document.getElementById("nsalt-warn");
+        const nicMl = (vol * target) / baseMg;
+        const flvMl = (vol * flvPct) / 100;
+        const addPg = (vol * targetPg) / 100 - nicMl * bPg - flvMl;
+        const addVg = (vol * targetVg) / 100 - nicMl * bVg;
+
+        if (nicMl + flvMl > vol || addPg < -0.05 || addVg < -0.05) {
+          warn.style.display = "block";
+          warn.textContent = "⚠️ Base strength is too low or PG/VG target is exceeded by flavor/nicotine. Increase Nic Salt Base mg/ml or lower target strength.";
+        } else warn.style.display = "none";
+
+        const sPg = Math.max(0, addPg), sVg = Math.max(0, addVg);
+        const rows = [
+          { name: `Nic Salt Base (${baseMg}mg/ml)`, ml: nicMl, g: nicMl * (bPg * D_PG + bVg * D_VG) },
+          { name: `Flavor Concentrates (PG, ${flvPct}%)`, ml: flvMl, g: flvMl * D_PG },
+          { name: "Propylene Glycol (PG)", ml: sPg, g: sPg * D_PG },
+          { name: "Vegetable Glycerin (VG)", ml: sVg, g: sVg * D_VG },
+        ];
+        const totG = rows.reduce((s, r) => s + r.g, 0);
+        document.getElementById("nsalt-headline").textContent = `${vol}ml · ${target}mg/ml Nic Salt`;
+        document.getElementById("nsalt-sub").textContent = `${targetPg}% PG / ${targetVg}% VG · Total Weight ${totG.toFixed(2)}g`;
+        document.getElementById("nsalt-tbody").innerHTML = rows.map((r) =>
+          `<tr><td><strong>${r.name}</strong></td><td>${((r.ml / vol) * 100).toFixed(1)}%</td><td>${r.ml.toFixed(2)} ml</td><td style="color:var(--primary);font-weight:700;">${r.g.toFixed(2)} g</td></tr>`
+        ).join("") + `<tr style="background:var(--bg-subtle);font-weight:800;"><td>Total</td><td>100%</td><td>${vol.toFixed(2)} ml</td><td>${totG.toFixed(2)} g</td></tr>`;
+
+        const tip = target >= 20
+          ? "1.0Ω–1.2Ω MTL Pod Coil @ 10W–14W (Do NOT sub-ohm!)"
+          : target >= 10
+          ? "0.8Ω–1.0Ω MTL Pod Coil @ 12W–18W"
+          : "0.4Ω–0.8Ω RDL / Sub-Ohm @ 20W–50W";
+        document.getElementById("nsalt-coil-tip").textContent = tip;
+        summaryTxt = `Nic Salt Recipe (${vol}ml | ${target}mg | ${targetPg}/${targetVg}):\n` + rows.map((r) => `- ${r.name}: ${r.ml.toFixed(2)}ml (${r.g.toFixed(2)}g)`).join("\n");
+      }
+
+      document.querySelectorAll("[data-nsp]").forEach((b) => b.addEventListener("click", () => {
+        const [v, t, bm, vg] = b.dataset.nsp.split("-");
+        document.getElementById("ns-vol").value = v;
+        document.getElementById("ns-target").value = t;
+        document.getElementById("ns-base").value = bm;
+        document.getElementById("ns-vg").value = vg;
+        update();
+      }));
+      ["ns-vol", "ns-target", "ns-base", "ns-base-carrier", "ns-vg", "ns-flv"].forEach((id) => {
+        document.getElementById(id).addEventListener("input", update);
+        document.getElementById(id).addEventListener("change", update);
+      });
+      document.getElementById("btn-copy-nsalt").addEventListener("click", () => TBH.copyText(summaryTxt));
+      update();
+    })();
+  </script>
+</body>
+</html>
